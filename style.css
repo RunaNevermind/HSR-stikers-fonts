@@ -23,6 +23,7 @@ body{
     position: relative;
 }
 
+
 .chat__container:after{
     position: absolute;
     content: " ";
@@ -194,8 +195,12 @@ body{
 }
 
 .loading{
-    content: url("https://github.com/RunaNevermind/HSR-stikers-fonts/raw/refs/heads/main/icons/loading.png");
-    width: 96px;
+    content: "";
+    flex-shrink: 0;  
+    background: url("https://github.com/RunaNevermind/HSR-stikers-fonts/raw/refs/heads/main/icons/loading.png")  no-repeat center;
+    background-size: 39px, auto, contain;
+    margin-top: 10px;
+    box-shadow: none;
 }
 
 .gray__border {
@@ -248,6 +253,183 @@ body{
     cursor: pointer;
 }
 
+
+/* *** Chat simpler *** */
+
+.chat__container_simple{
+    max-width: 360px;
+    width: 100%;
+    height: 713px;
+    border-radius: 0 15px 0 0;
+    display: flex;
+    flex-direction: column;
+    margin: 15px auto;
+    background-color: #d3d9dd;
+    position: relative;
+}
+
+.chat__container_simple .title__container {
+    padding: 11.5px 15px 5px;
+    border-bottom:2px solid #c4c8cb;
+}
+
+.chat__container_simple .title__name {
+    font-weight: 600;
+    font-size: 23px;
+    line-height:42.09px;
+    vertical-align:baseline;
+    letter-spacing:normal;
+    word-spacing:0px;
+    color:#121212;
+}
+
+.chat__container_simple .title__text {
+    font-family: 'Bahnschrift', sans-serif;
+    font-size: 22px;
+    color: #686666cf;
+    font-weight: 600;
+    max-width: 100%;
+    padding-right: 37px;
+}
+
+
+.chat__container_simple .main {
+    box-sizing: content-box;
+    margin: 15px 15px 15px 20.5px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+}
+
+.chat__container_simple .companion {
+    padding: 0 0 15px 0;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    font-size: 18px;
+    color: #666868;
+    font-weight: 500;
+}
+
+.chat__container_simple .companion__avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #363b37;
+    display: inline-block;
+
+    /* ключевое */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.chat__container_simple .companion__text {
+    position: relative;
+    margin-left: 0px;
+    font-size: 21px;
+    font-weight: 700;
+    color: #121212;
+    margin-top: 17px;
+}
+
+.chat__container_simple .companion__name {
+    position: absolute;
+    top: -53px;
+    left: 70px;
+    color: #686666cf;
+    margin-bottom: 6px;
+    font-size: 23px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.chat__container_simple .companion__message {
+    width: fit-content;
+    background-color: #ededed;
+    border-radius: 2px 10px 10px;
+    padding: 11.5px 23px;
+    font-weight: 600;
+    max-width: 530px;
+}
+
+.chat__container_simple .loading{
+    content: "";
+    flex-shrink: 0;
+    background: url(https://github.com/RunaNevermind/HSR-stikers-fonts/raw/refs/heads/main/icons/loading.png) no-repeat center;
+    background-size: 39px, auto, contain;
+    margin-top: 10px;
+    box-shadow: none;
+    margin-left: 70px;
+}
+
+.chat__container_simple .companion__message:not(:first-child):not(:nth-child(2)){
+    margin-top: 14px;
+}
+
+.chat__container_simple .companion__stiker{
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.chat__container_simple .pov {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 0 35px 0;
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    font-weight: 500;
+}
+.chat__container_simple .pov__avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #363b37;
+}
+.chat__container_simple .pov__text {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    margin-right: 23px;
+    font-size: 21px;
+    font-weight: 700;
+    color: #121212;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    position: relative;
+}
+.chat__container_simple .pov__name {
+    position: absolute;
+    top: -40px;
+    right: 50px;
+    color: #686666cf;
+    font-weight: 500;
+    margin-bottom: 6px;
+    font-size: 24px;
+    display: flex;
+    justify-content: end;
+}
+.chat__container_simple .pov__message {
+    width: fit-content;
+    background-color: #ddcaa5;;
+    border-radius: 20px 2px 20px 20px;
+    padding: 11.5px 23px;
+    margin-top: 17px;
+    font-weight: 600;
+    max-width: 530px;
+}
+
+.chat__container_simple .pov__message:not(:first-child):not(:nth-child(2)){
+    margin-top: 20px;
+}
+
+.chat__container_simple .pov__stiker{
+    width: 150px;
+    height: 150px;
+}
 
 
 /* *** Stikers *** */
