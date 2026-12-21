@@ -260,7 +260,7 @@ body{
     max-width: 360px;
     width: 100%;
     height: 713px;
-    border-radius: 0 15px 0 0;
+    border-radius: 0;
     display: flex;
     flex-direction: column;
     margin: 15px auto;
@@ -431,6 +431,14 @@ body{
     height: 150px;
 }
 
+.chat__container_simple .dialoque__options{
+    padding: 23px 25px;
+}
+
+.chat__container_simple .option{
+    font-size: 20px;
+}
+
 
 /* *** Stikers *** */
 
@@ -524,323 +532,810 @@ body{
 
 /* *** Avatars *** */
 
-
-
-.Acheron{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Acheron_Icon.png");
-}
-
-.Aglaea{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Aglaea_Icon.png");
-}
-
-.Anaxa{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Anaxa_Icon.png");
-}
-
-.Archer{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Archer_Icon.png");
-}
-
-.Argenti{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Argenti_Icon.png");
-}
-
-.Aventurine{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Aventurine_Icon.png");
-}
-
-.Bailu{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Bailu_Icon.png");
-}
-
-.BlackSwan{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Black_Swan_Icon.png");
-}
-
-.Blade{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Blade_Icon.png");
-}
-
-.Boothill{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Boothill_Icon.png");
-}
-
-.Bronya{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Bronya_Icon.png");
-}
-
-.Caelus_Destruction{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Destruction_Icon.png");
-}
-
-.Caelus_Harmony{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Harmony_Icon.png");
-}
-
-.Caelus_Preservation{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Preservation_Icon.png");
-}
-
-.Caelus_Remembrance{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Remembrance_Icon.png");
-}
-
-.Castorice{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Castorice_Icon.png");
-}
-
-.Cerydra{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Cerydra_Icon.png");
-}
-
-.Cipher{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Cipher_Icon.png");
-}
-
-.Clara{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Clara_Icon.png");
-}
-
-.Cyrena{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Cyrena_Icon.png");
-}
-
-.DanHeng{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Dan_Heng_Icon.png");
-}
-
-.DrRatio{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Dr._Ratio_Icon.png");
-}
-
-.Feixiao{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Feixiao_Icon.png");
-}
-
-.Firefly{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Firefly_Icon.png");
-}
-
-.FuXuan{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_FuXuan_Icon.png");
-}
-
-.Fuque{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Fuque_Icon.png");
-}
-
-.Gallagher{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Gallagher_Icon.png");
-}
-
-.Gepard{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Gepard_Icon.png");
-}
-
-.Guinaifen{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Guinaifen_Icon.png");
-}
-
-.Hanya{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hanya_Icon.png");
-}
-
-.Herta{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Herta_Icon.png");
-}
-
-.Himeko{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Himeko_Icon.png");
-}
-
-.Hook{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hook_Icon.png");
-}
-
-.Huohuo{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Huohuo_Icon.png");
-}
-
-.Hyacine{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hyacine_Icon.png");
-}
-
-.Hysilens{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hysilens_Icon.png");
-}
-
-.Jade{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jade_Icon.png");
-}
-
-.Jiaoqiu{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jiaoqiu_Icon.png");
-}
-
-.JingYuan{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jing_Yuan_Icon.png");
-}
-
-.Jingliu{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jingliu_Icon.png");
-}
-
-.Kafka{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Kafka_Icon.png");
-}
-
-.Lingsha{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Lingsha_Icon.png");
-}
-
-.Luka{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Luka_Icon.png");
-}
-
-.Luocha{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Luocha_Icon.png");
-}
-
-.Lynx{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Lynx_Icon.png");
-}
-
-.March7th{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_March_7th_Icon.png");
-}
-
-.Misha{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Misha_Icon.png");
-}
-
-.Moze{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Moze_Icon.png");
-}
-
-.Mydei{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Mydei_Icon.png");
-}
-
-.Natasha{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Natasha_Icon.png");
-}
-
-.Pela{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Pela_Icon.png");
-}
-
-.Qingque{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Qingque_Icon.png");
-}
-
-.Rappa{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Rappa_Icon.png");
-}
-
-.Robin{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Robin_Icon.png");
-}
-
-.RuanMei{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Ruan_Mei_Icon.png");
-}
-
-.Saber{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Saber_Icon.png");
-}
-
-.Sampo{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sampo_Icon.png");
-}
-
-.Seele{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Seele_Icon.png");
-}
-
-.Serval{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Serval_Icon.png");
-}
-
-.SilverWolf{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Silver_Wolf_Icon.png");
-}
-
-.Sparkle{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sparkle_Icon.png");
-}
-
-.Stelle_Destructioin{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Destructioin_Icon.png");
-}
-
-.Stelle_Harmony{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Harmony_Icon.png");
-}
-
-.Stelle_Preservation{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Preservation_Icon.png");
-}
-.Stelle_Remembrance{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Remembrance_Icon.png");
-}
-
-.Sunday{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sunday_Icon.png");
-}
-
-.Sushang{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sushang_Icon.png");
-}
-
-.Dahlia{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_The_Dahlia_Icon.png");
-}
-
-.TheHerta{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_The_Herta_Icon.png");
-}
-
-.Tingyun{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Tingyun_Icon.png");
-}
-
-.Topaz{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Topaz_and_Numby_Icon.png");
-}
-
-.Tribbie{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Tribbie_Icon.png");
-}
-
-.Welt{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Welt_Icon.png");
-}
-
-.Xueyi{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Xueyi_Icon.png");
-}
-
-.Yanging{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Yanging_Icon.png");
-}
-
-.Yukong{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Yukong_Icon.png");
-}
-
-.Yunli{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Yunli_Icon.png");
-}
-
-.Astral_Express{
-    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/NPC_Astral_Express_Icon.png");
-}
-
-.Group{
+/* *** Avatars (dialog + group + legacy) *** */
+
+/* Фолбэк для группового чата */
+.chat__container.is-group .companion__avatar,
+.chat__container_simple.is-group .companion__avatar {
     content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/NPC_Group_Icon.png");
 }
 
-.Anonymous{
+.Acheron,
+.chat__container.char-Acheron .companion__avatar,
+.chat__container_simple.char-Acheron .companion__avatar,
+.chat__container.is-group .companion.char-Acheron .companion__avatar,
+.chat__container_simple.is-group .companion.char-Acheron .companion__avatar,
+.chat__container.pov-Acheron .pov__avatar,
+.chat__container_simple.pov-Acheron .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Acheron_Icon.png");
+}
+
+.Aglaea,
+.chat__container.char-Aglaea .companion__avatar,
+.chat__container_simple.char-Aglaea .companion__avatar,
+.chat__container.is-group .companion.char-Aglaea .companion__avatar,
+.chat__container_simple.is-group .companion.char-Aglaea .companion__avatar,
+.chat__container.pov-Aglaea .pov__avatar,
+.chat__container_simple.pov-Aglaea .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Aglaea_Icon.png");
+}
+
+.Anaxa,
+.chat__container.char-Anaxa .companion__avatar,
+.chat__container_simple.char-Anaxa .companion__avatar,
+.chat__container.is-group .companion.char-Anaxa .companion__avatar,
+.chat__container_simple.is-group .companion.char-Anaxa .companion__avatar,
+.chat__container.pov-Anaxa .pov__avatar,
+.chat__container_simple.pov-Anaxa .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Anaxa_Icon.png");
+}
+
+.Archer,
+.chat__container.char-Archer .companion__avatar,
+.chat__container_simple.char-Archer .companion__avatar,
+.chat__container.is-group .companion.char-Archer .companion__avatar,
+.chat__container_simple.is-group .companion.char-Archer .companion__avatar,
+.chat__container.pov-Archer .pov__avatar,
+.chat__container_simple.pov-Archer .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Archer_Icon.png");
+}
+
+.Argenti,
+.chat__container.char-Argenti .companion__avatar,
+.chat__container_simple.char-Argenti .companion__avatar,
+.chat__container.is-group .companion.char-Argenti .companion__avatar,
+.chat__container_simple.is-group .companion.char-Argenti .companion__avatar,
+.chat__container.pov-Argenti .pov__avatar,
+.chat__container_simple.pov-Argenti .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Argenti_Icon.png");
+}
+
+.Aventurine,
+.chat__container.char-Aventurine .companion__avatar,
+.chat__container_simple.char-Aventurine .companion__avatar,
+.chat__container.is-group .companion.char-Aventurine .companion__avatar,
+.chat__container_simple.is-group .companion.char-Aventurine .companion__avatar,
+.chat__container.pov-Aventurine .pov__avatar,
+.chat__container_simple.pov-Aventurine .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Aventurine_Icon.png");
+}
+
+.Bailu,
+.chat__container.char-Bailu .companion__avatar,
+.chat__container_simple.char-Bailu .companion__avatar,
+.chat__container.is-group .companion.char-Bailu .companion__avatar,
+.chat__container_simple.is-group .companion.char-Bailu .companion__avatar,
+.chat__container.pov-Bailu .pov__avatar,
+.chat__container_simple.pov-Bailu .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Bailu_Icon.png");
+}
+
+.BlackSwan,
+.chat__container.char-BlackSwan .companion__avatar,
+.chat__container_simple.char-BlackSwan .companion__avatar,
+.chat__container.is-group .companion.char-BlackSwan .companion__avatar,
+.chat__container_simple.is-group .companion.char-BlackSwan .companion__avatar,
+.chat__container.pov-BlackSwan .pov__avatar,
+.chat__container_simple.pov-BlackSwan .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Black_Swan_Icon.png");
+}
+
+.Blade,
+.chat__container.char-Blade .companion__avatar,
+.chat__container_simple.char-Blade .companion__avatar,
+.chat__container.is-group .companion.char-Blade .companion__avatar,
+.chat__container_simple.is-group .companion.char-Blade .companion__avatar,
+.chat__container.pov-Blade .pov__avatar,
+.chat__container_simple.pov-Blade .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Blade_Icon.png");
+}
+
+.Boothill,
+.chat__container.char-Boothill .companion__avatar,
+.chat__container_simple.char-Boothill .companion__avatar,
+.chat__container.is-group .companion.char-Boothill .companion__avatar,
+.chat__container_simple.is-group .companion.char-Boothill .companion__avatar,
+.chat__container.pov-Boothill .pov__avatar,
+.chat__container_simple.pov-Boothill .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Boothill_Icon.png");
+}
+
+.Bronya,
+.chat__container.char-Bronya .companion__avatar,
+.chat__container_simple.char-Bronya .companion__avatar,
+.chat__container.is-group .companion.char-Bronya .companion__avatar,
+.chat__container_simple.is-group .companion.char-Bronya .companion__avatar,
+.chat__container.pov-Bronya .pov__avatar,
+.chat__container_simple.pov-Bronya .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Bronya_Icon.png");
+}
+
+.Caelus_Destruction,
+.chat__container.char-Caelus_Destruction .companion__avatar,
+.chat__container_simple.char-Caelus_Destruction .companion__avatar,
+.chat__container.is-group .companion.char-Caelus_Destruction .companion__avatar,
+.chat__container_simple.is-group .companion.char-Caelus_Destruction .companion__avatar,
+.chat__container.pov-Caelus_Destruction .pov__avatar,
+.chat__container_simple.pov-Caelus_Destruction .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Destruction_Icon.png");
+}
+
+.Caelus_Harmony,
+.chat__container.char-Caelus_Harmony .companion__avatar,
+.chat__container_simple.char-Caelus_Harmony .companion__avatar,
+.chat__container.is-group .companion.char-Caelus_Harmony .companion__avatar,
+.chat__container_simple.is-group .companion.char-Caelus_Harmony .companion__avatar,
+.chat__container.pov-Caelus_Harmony .pov__avatar,
+.chat__container_simple.pov-Caelus_Harmony .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Harmony_Icon.png");
+}
+
+.Caelus_Preservation,
+.chat__container.char-Caelus_Preservation .companion__avatar,
+.chat__container_simple.char-Caelus_Preservation .companion__avatar,
+.chat__container.is-group .companion.char-Caelus_Preservation .companion__avatar,
+.chat__container_simple.is-group .companion.char-Caelus_Preservation .companion__avatar,
+.chat__container.pov-Caelus_Preservation .pov__avatar,
+.chat__container_simple.pov-Caelus_Preservation .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Preservation_Icon.png");
+}
+
+.Caelus_Remembrance,
+.chat__container.char-Caelus_Remembrance .companion__avatar,
+.chat__container_simple.char-Caelus_Remembrance .companion__avatar,
+.chat__container.is-group .companion.char-Caelus_Remembrance .companion__avatar,
+.chat__container_simple.is-group .companion.char-Caelus_Remembrance .companion__avatar,
+.chat__container.pov-Caelus_Remembrance .pov__avatar,
+.chat__container_simple.pov-Caelus_Remembrance .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Caelus_Remembrance_Icon.png");
+}
+
+.Castorice,
+.chat__container.char-Castorice .companion__avatar,
+.chat__container_simple.char-Castorice .companion__avatar,
+.chat__container.is-group .companion.char-Castorice .companion__avatar,
+.chat__container_simple.is-group .companion.char-Castorice .companion__avatar,
+.chat__container.pov-Castorice .pov__avatar,
+.chat__container_simple.pov-Castorice .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Castorice_Icon.png");
+}
+
+.Cerydra,
+.chat__container.char-Cerydra .companion__avatar,
+.chat__container_simple.char-Cerydra .companion__avatar,
+.chat__container.is-group .companion.char-Cerydra .companion__avatar,
+.chat__container_simple.is-group .companion.char-Cerydra .companion__avatar,
+.chat__container.pov-Cerydra .pov__avatar,
+.chat__container_simple.pov-Cerydra .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Cerydra_Icon.png");
+}
+
+.Cipher,
+.chat__container.char-Cipher .companion__avatar,
+.chat__container_simple.char-Cipher .companion__avatar,
+.chat__container.is-group .companion.char-Cipher .companion__avatar,
+.chat__container_simple.is-group .companion.char-Cipher .companion__avatar,
+.chat__container.pov-Cipher .pov__avatar,
+.chat__container_simple.pov-Cipher .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Cipher_Icon.png");
+}
+
+.Clara,
+.chat__container.char-Clara .companion__avatar,
+.chat__container_simple.char-Clara .companion__avatar,
+.chat__container.is-group .companion.char-Clara .companion__avatar,
+.chat__container_simple.is-group .companion.char-Clara .companion__avatar,
+.chat__container.pov-Clara .pov__avatar,
+.chat__container_simple.pov-Clara .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Clara_Icon.png");
+}
+
+.Cyrena,
+.chat__container.char-Cyrena .companion__avatar,
+.chat__container_simple.char-Cyrena .companion__avatar,
+.chat__container.is-group .companion.char-Cyrena .companion__avatar,
+.chat__container_simple.is-group .companion.char-Cyrena .companion__avatar,
+.chat__container.pov-Cyrena .pov__avatar,
+.chat__container_simple.pov-Cyrena .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Cyrena_Icon.png");
+}
+
+.DanHeng,
+.chat__container.char-DanHeng .companion__avatar,
+.chat__container_simple.char-DanHeng .companion__avatar,
+.chat__container.is-group .companion.char-DanHeng .companion__avatar,
+.chat__container_simple.is-group .companion.char-DanHeng .companion__avatar,
+.chat__container.pov-DanHeng .pov__avatar,
+.chat__container_simple.pov-DanHeng .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Dan_Heng_Icon.png");
+}
+
+.DrRatio,
+.chat__container.char-DrRatio .companion__avatar,
+.chat__container_simple.char-DrRatio .companion__avatar,
+.chat__container.is-group .companion.char-DrRatio .companion__avatar,
+.chat__container_simple.is-group .companion.char-DrRatio .companion__avatar,
+.chat__container.pov-DrRatio .pov__avatar,
+.chat__container_simple.pov-DrRatio .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Dr._Ratio_Icon.png");
+}
+
+.Feixiao,
+.chat__container.char-Feixiao .companion__avatar,
+.chat__container_simple.char-Feixiao .companion__avatar,
+.chat__container.is-group .companion.char-Feixiao .companion__avatar,
+.chat__container_simple.is-group .companion.char-Feixiao .companion__avatar,
+.chat__container.pov-Feixiao .pov__avatar,
+.chat__container_simple.pov-Feixiao .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Feixiao_Icon.png");
+}
+
+.Firefly,
+.chat__container.char-Firefly .companion__avatar,
+.chat__container_simple.char-Firefly .companion__avatar,
+.chat__container.is-group .companion.char-Firefly .companion__avatar,
+.chat__container_simple.is-group .companion.char-Firefly .companion__avatar,
+.chat__container.pov-Firefly .pov__avatar,
+.chat__container_simple.pov-Firefly .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Firefly_Icon.png");
+}
+
+.FuXuan,
+.chat__container.char-FuXuan .companion__avatar,
+.chat__container_simple.char-FuXuan .companion__avatar,
+.chat__container.is-group .companion.char-FuXuan .companion__avatar,
+.chat__container_simple.is-group .companion.char-FuXuan .companion__avatar,
+.chat__container.pov-FuXuan .pov__avatar,
+.chat__container_simple.pov-FuXuan .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_FuXuan_Icon.png");
+}
+
+.Fuque,
+.chat__container.char-Fuque .companion__avatar,
+.chat__container_simple.char-Fuque .companion__avatar,
+.chat__container.is-group .companion.char-Fuque .companion__avatar,
+.chat__container_simple.is-group .companion.char-Fuque .companion__avatar,
+.chat__container.pov-Fuque .pov__avatar,
+.chat__container_simple.pov-Fuque .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Fuque_Icon.png");
+}
+
+.Gallagher,
+.chat__container.char-Gallagher .companion__avatar,
+.chat__container_simple.char-Gallagher .companion__avatar,
+.chat__container.is-group .companion.char-Gallagher .companion__avatar,
+.chat__container_simple.is-group .companion.char-Gallagher .companion__avatar,
+.chat__container.pov-Gallagher .pov__avatar,
+.chat__container_simple.pov-Gallagher .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Gallagher_Icon.png");
+}
+
+.Gepard,
+.chat__container.char-Gepard .companion__avatar,
+.chat__container_simple.char-Gepard .companion__avatar,
+.chat__container.is-group .companion.char-Gepard .companion__avatar,
+.chat__container_simple.is-group .companion.char-Gepard .companion__avatar,
+.chat__container.pov-Gepard .pov__avatar,
+.chat__container_simple.pov-Gepard .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Gepard_Icon.png");
+}
+
+.Guinaifen,
+.chat__container.char-Guinaifen .companion__avatar,
+.chat__container_simple.char-Guinaifen .companion__avatar,
+.chat__container.is-group .companion.char-Guinaifen .companion__avatar,
+.chat__container_simple.is-group .companion.char-Guinaifen .companion__avatar,
+.chat__container.pov-Guinaifen .pov__avatar,
+.chat__container_simple.pov-Guinaifen .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Guinaifen_Icon.png");
+}
+
+.Hanya,
+.chat__container.char-Hanya .companion__avatar,
+.chat__container_simple.char-Hanya .companion__avatar,
+.chat__container.is-group .companion.char-Hanya .companion__avatar,
+.chat__container_simple.is-group .companion.char-Hanya .companion__avatar,
+.chat__container.pov-Hanya .pov__avatar,
+.chat__container_simple.pov-Hanya .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hanya_Icon.png");
+}
+
+.Herta,
+.chat__container.char-Herta .companion__avatar,
+.chat__container_simple.char-Herta .companion__avatar,
+.chat__container.is-group .companion.char-Herta .companion__avatar,
+.chat__container_simple.is-group .companion.char-Herta .companion__avatar,
+.chat__container.pov-Herta .pov__avatar,
+.chat__container_simple.pov-Herta .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Herta_Icon.png");
+}
+
+.Himeko,
+.chat__container.char-Himeko .companion__avatar,
+.chat__container_simple.char-Himeko .companion__avatar,
+.chat__container.is-group .companion.char-Himeko .companion__avatar,
+.chat__container_simple.is-group .companion.char-Himeko .companion__avatar,
+.chat__container.pov-Himeko .pov__avatar,
+.chat__container_simple.pov-Himeko .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Himeko_Icon.png");
+}
+
+.Hook,
+.chat__container.char-Hook .companion__avatar,
+.chat__container_simple.char-Hook .companion__avatar,
+.chat__container.is-group .companion.char-Hook .companion__avatar,
+.chat__container_simple.is-group .companion.char-Hook .companion__avatar,
+.chat__container.pov-Hook .pov__avatar,
+.chat__container_simple.pov-Hook .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hook_Icon.png");
+}
+
+.Huohuo,
+.chat__container.char-Huohuo .companion__avatar,
+.chat__container_simple.char-Huohuo .companion__avatar,
+.chat__container.is-group .companion.char-Huohuo .companion__avatar,
+.chat__container_simple.is-group .companion.char-Huohuo .companion__avatar,
+.chat__container.pov-Huohuo .pov__avatar,
+.chat__container_simple.pov-Huohuo .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Huohuo_Icon.png");
+}
+
+.Hyacine,
+.chat__container.char-Hyacine .companion__avatar,
+.chat__container_simple.char-Hyacine .companion__avatar,
+.chat__container.is-group .companion.char-Hyacine .companion__avatar,
+.chat__container_simple.is-group .companion.char-Hyacine .companion__avatar,
+.chat__container.pov-Hyacine .pov__avatar,
+.chat__container_simple.pov-Hyacine .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hyacine_Icon.png");
+}
+
+.Hysilens,
+.chat__container.char-Hysilens .companion__avatar,
+.chat__container_simple.char-Hysilens .companion__avatar,
+.chat__container.is-group .companion.char-Hysilens .companion__avatar,
+.chat__container_simple.is-group .companion.char-Hysilens .companion__avatar,
+.chat__container.pov-Hysilens .pov__avatar,
+.chat__container_simple.pov-Hysilens .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Hysilens_Icon.png");
+}
+
+.Jade,
+.chat__container.char-Jade .companion__avatar,
+.chat__container_simple.char-Jade .companion__avatar,
+.chat__container.is-group .companion.char-Jade .companion__avatar,
+.chat__container_simple.is-group .companion.char-Jade .companion__avatar,
+.chat__container.pov-Jade .pov__avatar,
+.chat__container_simple.pov-Jade .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jade_Icon.png");
+}
+
+.Jiaoqiu,
+.chat__container.char-Jiaoqiu .companion__avatar,
+.chat__container_simple.char-Jiaoqiu .companion__avatar,
+.chat__container.is-group .companion.char-Jiaoqiu .companion__avatar,
+.chat__container_simple.is-group .companion.char-Jiaoqiu .companion__avatar,
+.chat__container.pov-Jiaoqiu .pov__avatar,
+.chat__container_simple.pov-Jiaoqiu .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jiaoqiu_Icon.png");
+}
+
+.JingYuan,
+.chat__container.char-JingYuan .companion__avatar,
+.chat__container_simple.char-JingYuan .companion__avatar,
+.chat__container.is-group .companion.char-JingYuan .companion__avatar,
+.chat__container_simple.is-group .companion.char-JingYuan .companion__avatar,
+.chat__container.pov-JingYuan .pov__avatar,
+.chat__container_simple.pov-JingYuan .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jing_Yuan_Icon.png");
+}
+
+.Jingliu,
+.chat__container.char-Jingliu .companion__avatar,
+.chat__container_simple.char-Jingliu .companion__avatar,
+.chat__container.is-group .companion.char-Jingliu .companion__avatar,
+.chat__container_simple.is-group .companion.char-Jingliu .companion__avatar,
+.chat__container.pov-Jingliu .pov__avatar,
+.chat__container_simple.pov-Jingliu .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Jingliu_Icon.png");
+}
+
+.Kafka,
+.chat__container.char-Kafka .companion__avatar,
+.chat__container_simple.char-Kafka .companion__avatar,
+.chat__container.is-group .companion.char-Kafka .companion__avatar,
+.chat__container_simple.is-group .companion.char-Kafka .companion__avatar,
+.chat__container.pov-Kafka .pov__avatar,
+.chat__container_simple.pov-Kafka .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Kafka_Icon.png");
+}
+
+.Lingsha,
+.chat__container.char-Lingsha .companion__avatar,
+.chat__container_simple.char-Lingsha .companion__avatar,
+.chat__container.is-group .companion.char-Lingsha .companion__avatar,
+.chat__container_simple.is-group .companion.char-Lingsha .companion__avatar,
+.chat__container.pov-Lingsha .pov__avatar,
+.chat__container_simple.pov-Lingsha .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Lingsha_Icon.png");
+}
+
+.Luka,
+.chat__container.char-Luka .companion__avatar,
+.chat__container_simple.char-Luka .companion__avatar,
+.chat__container.is-group .companion.char-Luka .companion__avatar,
+.chat__container_simple.is-group .companion.char-Luka .companion__avatar,
+.chat__container.pov-Luka .pov__avatar,
+.chat__container_simple.pov-Luka .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Luka_Icon.png");
+}
+
+.Luocha,
+.chat__container.char-Luocha .companion__avatar,
+.chat__container_simple.char-Luocha .companion__avatar,
+.chat__container.is-group .companion.char-Luocha .companion__avatar,
+.chat__container_simple.is-group .companion.char-Luocha .companion__avatar,
+.chat__container.pov-Luocha .pov__avatar,
+.chat__container_simple.pov-Luocha .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Luocha_Icon.png");
+}
+
+.Lynx,
+.chat__container.char-Lynx .companion__avatar,
+.chat__container_simple.char-Lynx .companion__avatar,
+.chat__container.is-group .companion.char-Lynx .companion__avatar,
+.chat__container_simple.is-group .companion.char-Lynx .companion__avatar,
+.chat__container.pov-Lynx .pov__avatar,
+.chat__container_simple.pov-Lynx .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Lynx_Icon.png");
+}
+
+.March7th,
+.chat__container.char-March7th .companion__avatar,
+.chat__container_simple.char-March7th .companion__avatar,
+.chat__container.is-group .companion.char-March7th .companion__avatar,
+.chat__container_simple.is-group .companion.char-March7th .companion__avatar,
+.chat__container.pov-March7th .pov__avatar,
+.chat__container_simple.pov-March7th .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_March_7th_Icon.png");
+}
+
+.Misha,
+.chat__container.char-Misha .companion__avatar,
+.chat__container_simple.char-Misha .companion__avatar,
+.chat__container.is-group .companion.char-Misha .companion__avatar,
+.chat__container_simple.is-group .companion.char-Misha .companion__avatar,
+.chat__container.pov-Misha .pov__avatar,
+.chat__container_simple.pov-Misha .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Misha_Icon.png");
+}
+
+.Moze,
+.chat__container.char-Moze .companion__avatar,
+.chat__container_simple.char-Moze .companion__avatar,
+.chat__container.is-group .companion.char-Moze .companion__avatar,
+.chat__container_simple.is-group .companion.char-Moze .companion__avatar,
+.chat__container.pov-Moze .pov__avatar,
+.chat__container_simple.pov-Moze .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Moze_Icon.png");
+}
+
+.Mydei,
+.chat__container.char-Mydei .companion__avatar,
+.chat__container_simple.char-Mydei .companion__avatar,
+.chat__container.is-group .companion.char-Mydei .companion__avatar,
+.chat__container_simple.is-group .companion.char-Mydei .companion__avatar,
+.chat__container.pov-Mydei .pov__avatar,
+.chat__container_simple.pov-Mydei .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Mydei_Icon.png");
+}
+
+.Natasha,
+.chat__container.char-Natasha .companion__avatar,
+.chat__container_simple.char-Natasha .companion__avatar,
+.chat__container.is-group .companion.char-Natasha .companion__avatar,
+.chat__container_simple.is-group .companion.char-Natasha .companion__avatar,
+.chat__container.pov-Natasha .pov__avatar,
+.chat__container_simple.pov-Natasha .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Natasha_Icon.png");
+}
+
+.Pela,
+.chat__container.char-Pela .companion__avatar,
+.chat__container_simple.char-Pela .companion__avatar,
+.chat__container.is-group .companion.char-Pela .companion__avatar,
+.chat__container_simple.is-group .companion.char-Pela .companion__avatar,
+.chat__container.pov-Pela .pov__avatar,
+.chat__container_simple.pov-Pela .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Pela_Icon.png");
+}
+
+.Qingque,
+.chat__container.char-Qingque .companion__avatar,
+.chat__container_simple.char-Qingque .companion__avatar,
+.chat__container.is-group .companion.char-Qingque .companion__avatar,
+.chat__container_simple.is-group .companion.char-Qingque .companion__avatar,
+.chat__container.pov-Qingque .pov__avatar,
+.chat__container_simple.pov-Qingque .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Qingque_Icon.png");
+}
+
+.Rappa,
+.chat__container.char-Rappa .companion__avatar,
+.chat__container_simple.char-Rappa .companion__avatar,
+.chat__container.is-group .companion.char-Rappa .companion__avatar,
+.chat__container_simple.is-group .companion.char-Rappa .companion__avatar,
+.chat__container.pov-Rappa .pov__avatar,
+.chat__container_simple.pov-Rappa .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Rappa_Icon.png");
+}
+
+.Robin,
+.chat__container.char-Robin .companion__avatar,
+.chat__container_simple.char-Robin .companion__avatar,
+.chat__container.is-group .companion.char-Robin .companion__avatar,
+.chat__container_simple.is-group .companion.char-Robin .companion__avatar,
+.chat__container.pov-Robin .pov__avatar,
+.chat__container_simple.pov-Robin .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Robin_Icon.png");
+}
+
+.RuanMei,
+.chat__container.char-RuanMei .companion__avatar,
+.chat__container_simple.char-RuanMei .companion__avatar,
+.chat__container.is-group .companion.char-RuanMei .companion__avatar,
+.chat__container_simple.is-group .companion.char-RuanMei .companion__avatar,
+.chat__container.pov-RuanMei .pov__avatar,
+.chat__container_simple.pov-RuanMei .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Ruan_Mei_Icon.png");
+}
+
+.Saber,
+.chat__container.char-Saber .companion__avatar,
+.chat__container_simple.char-Saber .companion__avatar,
+.chat__container.is-group .companion.char-Saber .companion__avatar,
+.chat__container_simple.is-group .companion.char-Saber .companion__avatar,
+.chat__container.pov-Saber .pov__avatar,
+.chat__container_simple.pov-Saber .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Saber_Icon.png");
+}
+
+.Sampo,
+.chat__container.char-Sampo .companion__avatar,
+.chat__container_simple.char-Sampo .companion__avatar,
+.chat__container.is-group .companion.char-Sampo .companion__avatar,
+.chat__container_simple.is-group .companion.char-Sampo .companion__avatar,
+.chat__container.pov-Sampo .pov__avatar,
+.chat__container_simple.pov-Sampo .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sampo_Icon.png");
+}
+
+.Seele,
+.chat__container.char-Seele .companion__avatar,
+.chat__container_simple.char-Seele .companion__avatar,
+.chat__container.is-group .companion.char-Seele .companion__avatar,
+.chat__container_simple.is-group .companion.char-Seele .companion__avatar,
+.chat__container.pov-Seele .pov__avatar,
+.chat__container_simple.pov-Seele .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Seele_Icon.png");
+}
+
+.Serval,
+.chat__container.char-Serval .companion__avatar,
+.chat__container_simple.char-Serval .companion__avatar,
+.chat__container.is-group .companion.char-Serval .companion__avatar,
+.chat__container_simple.is-group .companion.char-Serval .companion__avatar,
+.chat__container.pov-Serval .pov__avatar,
+.chat__container_simple.pov-Serval .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Serval_Icon.png");
+}
+
+.SilverWolf,
+.chat__container.char-SilverWolf .companion__avatar,
+.chat__container_simple.char-SilverWolf .companion__avatar,
+.chat__container.is-group .companion.char-SilverWolf .companion__avatar,
+.chat__container_simple.is-group .companion.char-SilverWolf .companion__avatar,
+.chat__container.pov-SilverWolf .pov__avatar,
+.chat__container_simple.pov-SilverWolf .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Silver_Wolf_Icon.png");
+}
+
+.Sparkle,
+.chat__container.char-Sparkle .companion__avatar,
+.chat__container_simple.char-Sparkle .companion__avatar,
+.chat__container.is-group .companion.char-Sparkle .companion__avatar,
+.chat__container_simple.is-group .companion.char-Sparkle .companion__avatar,
+.chat__container.pov-Sparkle .pov__avatar,
+.chat__container_simple.pov-Sparkle .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sparkle_Icon.png");
+}
+
+.Stelle_Destructioin,
+.chat__container.char-Stelle_Destructioin .companion__avatar,
+.chat__container_simple.char-Stelle_Destructioin .companion__avatar,
+.chat__container.is-group .companion.char-Stelle_Destructioin .companion__avatar,
+.chat__container_simple.is-group .companion.char-Stelle_Destructioin .companion__avatar,
+.chat__container.pov-Stelle_Destructioin .pov__avatar,
+.chat__container_simple.pov-Stelle_Destructioin .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Destructioin_Icon.png");
+}
+
+.Stelle_Harmony,
+.chat__container.char-Stelle_Harmony .companion__avatar,
+.chat__container_simple.char-Stelle_Harmony .companion__avatar,
+.chat__container.is-group .companion.char-Stelle_Harmony .companion__avatar,
+.chat__container_simple.is-group .companion.char-Stelle_Harmony .companion__avatar,
+.chat__container.pov-Stelle_Harmony .pov__avatar,
+.chat__container_simple.pov-Stelle_Harmony .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Harmony_Icon.png");
+}
+
+.Stelle_Preservation,
+.chat__container.char-Stelle_Preservation .companion__avatar,
+.chat__container_simple.char-Stelle_Preservation .companion__avatar,
+.chat__container.is-group .companion.char-Stelle_Preservation .companion__avatar,
+.chat__container_simple.is-group .companion.char-Stelle_Preservation .companion__avatar,
+.chat__container.pov-Stelle_Preservation .pov__avatar,
+.chat__container_simple.pov-Stelle_Preservation .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Preservation_Icon.png");
+}
+
+.Stelle_Remembrance,
+.chat__container.char-Stelle_Remembrance .companion__avatar,
+.chat__container_simple.char-Stelle_Remembrance .companion__avatar,
+.chat__container.is-group .companion.char-Stelle_Remembrance .companion__avatar,
+.chat__container_simple.is-group .companion.char-Stelle_Remembrance .companion__avatar,
+.chat__container.pov-Stelle_Remembrance .pov__avatar,
+.chat__container_simple.pov-Stelle_Remembrance .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Stelle_Remembrance_Icon.png");
+}
+
+.Sunday,
+.chat__container.char-Sunday .companion__avatar,
+.chat__container_simple.char-Sunday .companion__avatar,
+.chat__container.is-group .companion.char-Sunday .companion__avatar,
+.chat__container_simple.is-group .companion.char-Sunday .companion__avatar,
+.chat__container.pov-Sunday .pov__avatar,
+.chat__container_simple.pov-Sunday .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sunday_Icon.png");
+}
+
+.Sushang,
+.chat__container.char-Sushang .companion__avatar,
+.chat__container_simple.char-Sushang .companion__avatar,
+.chat__container.is-group .companion.char-Sushang .companion__avatar,
+.chat__container_simple.is-group .companion.char-Sushang .companion__avatar,
+.chat__container.pov-Sushang .pov__avatar,
+.chat__container_simple.pov-Sushang .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Sushang_Icon.png");
+}
+
+.Dahlia,
+.chat__container.char-Dahlia .companion__avatar,
+.chat__container_simple.char-Dahlia .companion__avatar,
+.chat__container.is-group .companion.char-Dahlia .companion__avatar,
+.chat__container_simple.is-group .companion.char-Dahlia .companion__avatar,
+.chat__container.pov-Dahlia .pov__avatar,
+.chat__container_simple.pov-Dahlia .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_The_Dahlia_Icon.png");
+}
+
+.TheHerta,
+.chat__container.char-TheHerta .companion__avatar,
+.chat__container_simple.char-TheHerta .companion__avatar,
+.chat__container.is-group .companion.char-TheHerta .companion__avatar,
+.chat__container_simple.is-group .companion.char-TheHerta .companion__avatar,
+.chat__container.pov-TheHerta .pov__avatar,
+.chat__container_simple.pov-TheHerta .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_The_Herta_Icon.png");
+}
+
+.Tingyun,
+.chat__container.char-Tingyun .companion__avatar,
+.chat__container_simple.char-Tingyun .companion__avatar,
+.chat__container.is-group .companion.char-Tingyun .companion__avatar,
+.chat__container_simple.is-group .companion.char-Tingyun .companion__avatar,
+.chat__container.pov-Tingyun .pov__avatar,
+.chat__container_simple.pov-Tingyun .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Tingyun_Icon.png");
+}
+
+.Topaz,
+.chat__container.char-Topaz .companion__avatar,
+.chat__container_simple.char-Topaz .companion__avatar,
+.chat__container.is-group .companion.char-Topaz .companion__avatar,
+.chat__container_simple.is-group .companion.char-Topaz .companion__avatar,
+.chat__container.pov-Topaz .pov__avatar,
+.chat__container_simple.pov-Topaz .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Topaz_and_Numby_Icon.png");
+}
+
+.Tribbie,
+.chat__container.char-Tribbie .companion__avatar,
+.chat__container_simple.char-Tribbie .companion__avatar,
+.chat__container.is-group .companion.char-Tribbie .companion__avatar,
+.chat__container_simple.is-group .companion.char-Tribbie .companion__avatar,
+.chat__container.pov-Tribbie .pov__avatar,
+.chat__container_simple.pov-Tribbie .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Tribbie_Icon.png");
+}
+
+.Welt,
+.chat__container.char-Welt .companion__avatar,
+.chat__container_simple.char-Welt .companion__avatar,
+.chat__container.is-group .companion.char-Welt .companion__avatar,
+.chat__container_simple.is-group .companion.char-Welt .companion__avatar,
+.chat__container.pov-Welt .pov__avatar,
+.chat__container_simple.pov-Welt .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Welt_Icon.png");
+}
+
+.Xueyi,
+.chat__container.char-Xueyi .companion__avatar,
+.chat__container_simple.char-Xueyi .companion__avatar,
+.chat__container.is-group .companion.char-Xueyi .companion__avatar,
+.chat__container_simple.is-group .companion.char-Xueyi .companion__avatar,
+.chat__container.pov-Xueyi .pov__avatar,
+.chat__container_simple.pov-Xueyi .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Xueyi_Icon.png");
+}
+
+.Yanging,
+.chat__container.char-Yanging .companion__avatar,
+.chat__container_simple.char-Yanging .companion__avatar,
+.chat__container.is-group .companion.char-Yanging .companion__avatar,
+.chat__container_simple.is-group .companion.char-Yanging .companion__avatar,
+.chat__container.pov-Yanging .pov__avatar,
+.chat__container_simple.pov-Yanging .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Yanging_Icon.png");
+}
+
+.Yukong,
+.chat__container.char-Yukong .companion__avatar,
+.chat__container_simple.char-Yukong .companion__avatar,
+.chat__container.is-group .companion.char-Yukong .companion__avatar,
+.chat__container_simple.is-group .companion.char-Yukong .companion__avatar,
+.chat__container.pov-Yukong .pov__avatar,
+.chat__container_simple.pov-Yukong .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Yukong_Icon.png");
+}
+
+.Yunli,
+.chat__container.char-Yunli .companion__avatar,
+.chat__container_simple.char-Yunli .companion__avatar,
+.chat__container.is-group .companion.char-Yunli .companion__avatar,
+.chat__container_simple.is-group .companion.char-Yunli .companion__avatar,
+.chat__container.pov-Yunli .pov__avatar,
+.chat__container_simple.pov-Yunli .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Yunli_Icon.png");
+}
+
+.Astral_Express,
+.chat__container.char-Astral_Express .companion__avatar,
+.chat__container_simple.char-Astral_Express .companion__avatar,
+.chat__container.is-group .companion.char-Astral_Express .companion__avatar,
+.chat__container_simple.is-group .companion.char-Astral_Express .companion__avatar,
+.chat__container.pov-Astral_Express .pov__avatar,
+.chat__container_simple.pov-Astral_Express .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/NPC_Astral_Express_Icon.png");
+}
+
+.Group,
+.chat__container.char-Group .companion__avatar,
+.chat__container_simple.char-Group .companion__avatar,
+.chat__container.is-group .companion.char-Group .companion__avatar,
+.chat__container_simple.is-group .companion.char-Group .companion__avatar,
+.chat__container.pov-Group .pov__avatar,
+.chat__container_simple.pov-Group .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/NPC_Group_Icon.png");
+}
+
+.Anonymous,
+.chat__container.char-Anonymous .companion__avatar,
+.chat__container_simple.char-Anonymous .companion__avatar,
+.chat__container.is-group .companion.char-Anonymous .companion__avatar,
+.chat__container_simple.is-group .companion.char-Anonymous .companion__avatar,
+.chat__container.pov-Anonymous .pov__avatar,
+.chat__container_simple.pov-Anonymous .pov__avatar {
     content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Profile_Picture_None.png");
 }
