@@ -1,6 +1,5 @@
 
 *{
-    font-family: 'Bahnschrift', sans-serif;
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -9,6 +8,8 @@
 
 
 .chat__container {
+    font-family: 'Bahnschrift', sans-serif;
+    box-sizing: border-box;
     max-width: 720px;
     width: 100%;
     height: 713px;
@@ -36,6 +37,7 @@
 .title__container {
     padding: 11.5px 34.5px 5px;
     border-bottom:2px solid #c4c8cb;
+    font-family: 'Bahnschrift', sans-serif;
 }
 
 .close__icon::after{
@@ -49,6 +51,7 @@
 }
 
 .title__name {
+    font-family: 'Bahnschrift', sans-serif;
     font-weight: 600;
     font-size: 28.06px;
     line-height:42.09px;
@@ -73,7 +76,7 @@
     padding-right: 20px;
     display: flex;
     flex-direction: column;
-    overflow-y: scroll;
+    overflow-y: auto;
 }
 
 .main::-webkit-scrollbar{
@@ -254,9 +257,10 @@
 /* *** Chat simpler *** */
 
 .chat__container_simple{
+    font-family: 'Bahnschrift', sans-serif;
     max-width: 360px;
     width: 100%;
-    height: 713px;
+    max-height: 713px;
     border-radius: 0;
     display: flex;
     flex-direction: column;
@@ -296,7 +300,6 @@
     padding-right: 20px;
     display: flex;
     flex-direction: column;
-    overflow-y: scroll;
 }
 
 .chat__container_simple .companion {
@@ -504,8 +507,16 @@
     color: #63686b;
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
     align-items: center;
+}
+
+.forum__op-footer > span {
+    margin-right: 12px;
+    margin-bottom: 6px;
+}
+
+.forum__op-footer > span:last-child {
+    margin-right: 0;
 }
 
 .forum__op-tag {
