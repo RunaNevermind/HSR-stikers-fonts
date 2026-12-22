@@ -160,28 +160,25 @@
 .media-chip {
     display: inline-flex;
     align-items: center;
-    max-width: 100%;
     padding: 8px 14px;
-    border-radius: 12px;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: 600;
-    letter-spacing: 0.02em;
     box-shadow: none;
+    cursor: pointer;
 }
 
 .media-chip__meta {
-    margin-left: 8px;
-    font-size: 14px;
+    margin-left: 6px;
+    padding-top: 4px;
+    font-size: 18px;
     font-weight: 500;
-    opacity: 0.78;
-    word-break: break-all;
+    opacity: 0.72;
 }
 
-/* Вариант для собеседника (перебивает фон пузыря) */
 .companion .media-chip {
-    background-color: #e2e6e9;
-    border: 1px solid #b8bec2;
-    color: #2c3135;
+    background-color: #e4e8eb;
+    border: 1px dashed #aab1b6;
+    color: #363b3f;
 }
 
 .pov {
@@ -237,18 +234,9 @@
 }
 
 .pov .media-chip {
-    background-color: #d4c098;
-    border: 1px solid #b6a179;
-    color: #2b2314;
-}
-
-
-
-.media-chip--photo::before {
-    content: "🖼";
-    margin-right: 7px;
-    font-size: 15px;
-    line-height: 1;
+    background-color: #d6c29a;
+    border: 1px dashed #ad976e;
+    color: #3a301e;
 }
 
 .loading{
