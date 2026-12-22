@@ -7,9 +7,6 @@
     line-height:1.5em;
 }
 
-body{
-    background-color: #302d32;
-}
 
 .chat__container {
     max-width: 720px;
@@ -437,6 +434,234 @@ body{
 
 .chat__container_simple .option{
     font-size: 20px;
+}
+
+
+/* *** Forum snippets *** */
+
+.forum__container {
+    max-width: 920px;
+    width: 100%;
+    margin: 30px auto;
+    background-color: #d3d9dd;
+    border: 1px solid #aeb2b5;
+    border-radius: 6px;
+    overflow: hidden;
+    font-family: 'Bahnschrift', sans-serif;
+    color: #121212;
+}
+
+.forum__header {
+    padding: 16px 24px 12px;
+    background-color: #c6ccd0;
+    border-bottom: 2px solid #aeb2b5;
+}
+
+.forum__board {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #5b6063;
+    margin-bottom: 4px;
+}
+
+.forum__title {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3em;
+    color: #121212;
+    margin-bottom: 6px;
+}
+
+.forum__meta {
+    font-size: 15px;
+    color: #55595c;
+}
+
+.forum__op {
+    padding: 18px 24px 14px;
+    background-color: #f6f7f8;
+    border-bottom: 3px solid #cfd4d7;
+}
+
+.forum__op-text {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.55em;
+    color: #121212;
+}
+
+.forum__op-text + .forum__op-text {
+    margin-top: 12px;
+}
+
+.forum__op-footer {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid #e1e5e8;
+    font-size: 14px;
+    color: #63686b;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.forum__op-tag {
+    padding: 2px 8px;
+    background-color: #e4e8eb;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #4f5457;
+}
+
+.forum__post {
+    padding: 14px 24px;
+    background-color: #ededed;
+    border-bottom: 1px solid #cfd4d7;
+}
+
+.forum__post:last-child {
+    border-bottom: none;
+}
+
+.forum__author {
+    font-size: 16px;
+    color: #2c2f31;
+    margin-bottom: 5px;
+}
+
+.forum__time {
+    font-size: 14px;
+    font-weight: 400;
+    color: #6d7275;
+}
+
+.forum__text {
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.45em;
+    color: #1c1e20;
+}
+
+/* Вложенные ответы (1–3 уровня) */
+.forum__post.is-reply {
+    position: relative;
+    margin-left: 0;
+    padding-left: 34px;
+    background-color: #ededed;
+    border-top: none;
+}
+
+.forum__post.is-reply::before {
+    content: "";
+    position: absolute;
+    left: 16px;
+    top: 0;
+    bottom: 12px;
+    width: 2px;
+    background-color: #c1c7cb;
+}
+
+.forum__post.is-reply .forum__author::before {
+    content: "↳ ";
+    color: #7d8387;
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+.forum__post.is-reply.level-2 {
+    padding-left: 54px;
+}
+
+.forum__post.is-reply.level-2::before {
+    left: 36px;
+}
+
+.forum__post.is-reply.level-3 {
+    padding-left: 74px;
+}
+
+.forum__post.is-reply.level-3::before {
+    left: 56px;
+}
+
+/* Сообщение модератора */
+.forum__post.is-mod {
+    background-color: #e8e1d3;
+    border-left: 4px solid #9c7a3c;
+}
+
+.forum__post.is-mod .forum__author {
+    color: #5a4319;
+}
+
+.forum__badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #fff;
+    background-color: #8c6a2e;
+    border-radius: 3px;
+    vertical-align: middle;
+}
+
+/* Удалённое сообщение */
+.forum__post.is-deleted {
+    background-color: #dcdfe1;
+    color: #6e7377;
+    font-style: italic;
+    border-left: 3px dashed #9da3a7;
+}
+
+.forum__post.is-deleted .forum__author,
+.forum__post.is-deleted .forum__text {
+    color: #6e7377;
+}
+
+/* Компактный режим */
+.forum__container.is-compact {
+    max-width: 460px;
+}
+
+.forum__container.is-compact .forum__header,
+.forum__container.is-compact .forum__op,
+.forum__container.is-compact .forum__post {
+    padding: 12px 16px;
+}
+
+.forum__container.is-compact .forum__op-text {
+    font-size: 16px;
+}
+
+.forum__container.is-compact .forum__post.is-reply {
+    margin-left: 0;
+    padding-left: 26px;
+}
+
+.forum__container.is-compact .forum__post.is-reply::before {
+    left: 12px;
+}
+
+.forum__container.is-compact .forum__post.is-reply.level-2 {
+    padding-left: 40px;
+}
+
+.forum__container.is-compact .forum__post.is-reply.level-2::before {
+    left: 26px;
+}
+
+.forum__container.is-compact .forum__post.is-reply.level-3 {
+    padding-left: 54px;
+}
+
+.forum__container.is-compact .forum__post.is-reply.level-3::before {
+    left: 40px;
 }
 
 
