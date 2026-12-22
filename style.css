@@ -1575,3 +1575,13 @@
 .chat__container_simple.pov-Anonymous .pov__avatar {
     content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Profile_Picture_None.png");
 }
+
+.Rosa,
+.chat__container.char-Rosa .companion__avatar,
+.chat__container_simple.char-Rosa .companion__avatar,
+.chat__container.is-group .companion.char-Rosa .companion__avatar,
+.chat__container_simple.is-group .companion.char-Rosa .companion__avatar,
+.chat__container.pov-Rosa .pov__avatar,
+.chat__container_simple.pov-Rosa .pov__avatar {
+    content: url("https://raw.githubusercontent.com/RunaNevermind/HSR-stikers-fonts/main/avatars/Character_Rosa_Icon.png");
+}
